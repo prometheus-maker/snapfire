@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Full Page Screenshot & Webpage Capture – Snapfire",
+  "name": "Full Page Screenshot & Web Capture – Snapfire",
   "version": "1.0.1",
   "description": "Full page screenshot of any webpage in one click, as PNG or JPEG. A webpage screenshot with no seams and no repeated sticky headers, lazy images loaded first. Save, copy or view at full size. Free, no account, nothing leaves your browser.",
   "homepage_url": "https://github.com/prometheus-maker/snapfire",
