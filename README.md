@@ -1,6 +1,6 @@
 # 🔥 Snapfire – Full Page Screenshot
 
-A Firefox add-on that screenshots the **whole page** in one click. Free, no account, no upsell, nothing leaves
+A Firefox add-on that screenshots the **whole page** in one click. Free, no account, nothing leaves
 your browser.
 
 ![One click on Snapfire: the whole page saved as one image (a real capture of a 4,632 px page)](docs/demo.gif)
@@ -31,6 +31,13 @@ sticky header and a lazy-loaded block, a long Wikipedia article (53,000 px) and 
 image sizes, that the bottom of each shot is drawn, and the saved file.
 
 Plain JavaScript, no libraries, no build step.
+
+## Related
+
+Snapfire takes one screenshot at a time. For whole pages in bulk, from a list of URLs or on a schedule, I also
+make [Website Screenshot](https://apify.com/prometheus-maker/website-screenshot?fpr=ntnb5t), a paid Apify actor
+that runs in the cloud and saves PNG, JPEG or PDF files. It's a separate service; Snapfire stays free and doesn't
+need it. Apify links are referral links.
 
 ## Who made it
 
