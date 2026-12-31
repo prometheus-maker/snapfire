@@ -94,7 +94,7 @@ browser.runtime.onMessage.addListener(async (msg, sender) => {
   }
 });
 
-browser.commands.onCommand.addListener(async (name) => {
+if (browser.commands && browser.commands.onCommand) browser.commands.onCommand.addListener(async (name) => {
   if (name !== "capture-full") return;
   const [tab] = await browser.tabs.query({ active: true, currentWindow: true });
   capture(tab, "full", "png").catch((e) => console.warn("Snapfire:", String(e), e && e.stack));
